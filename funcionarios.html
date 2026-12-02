@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colaboradores - MedConnect</title>
+    <link rel="stylesheet" href="public/css/app.css">
+    <link rel="stylesheet" href="public/css/cadastrar.css">
+    <link rel="stylesheet" href="public/css/preview.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+<div class="app-layout">
+    <aside class="sidebar" aria-label="Navegação principal">
+        <div>
+            <a class="sidebar-brand" href="index.html"><span class="logo-icon" aria-hidden="true">M</span><span>MedConnect</span></a>
+            <nav class="sidebar-nav" aria-label="Menu principal">
+                <ul class="sidebar-menu">
+                    <li><a href="dashboard.html"><span aria-hidden="true">📊</span> Dashboard</a></li>
+                    <li><a href="prontuarios.html"><span aria-hidden="true">📋</span> Prontuários</a></li>
+                    <li><a href="agendamentos.html"><span aria-hidden="true">📅</span> Agendamentos</a></li>
+                    <li><a href="funcionarios.html" class="active" aria-current="page"><span aria-hidden="true">👥</span> Colaboradores</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="sidebar-footer"><a class="btn-logout" href="index.html"><span aria-hidden="true">↳</span> Voltar ao portal</a></div>
+    </aside>
+    <main id="conteudo" class="main-content" tabindex="-1">
+        <header class="content-header">
+            <div><p class="eyebrow">Administração</p><h1>Gestão de colaboradores</h1><p>Cadastre novos usuários e controle os acessos ao sistema</p></div>
+            <a href="dashboard.html" class="btn-voltar-painel"><span aria-hidden="true">&larr;</span> Voltar ao Painel</a>
+        </header>
+        <p class="preview-note" role="note">Pré-visualização estática: dados demonstrativos; formulários não salvam informações.</p>
+        <div class="grid-container">
+            <section class="card-box">
+                <h2>Cadastrar Novo Colaborador</h2>
+                <form method="post" action="#" data-preview-form>
+                    <div class="form-group"><label for="nome">Nome completo</label><input id="nome" name="nome" autocomplete="name" placeholder="Digite o nome completo" required></div>
+                    <div class="form-group"><label for="email">E-mail profissional</label><input id="email" name="email" type="email" autocomplete="email" placeholder="seuemail@example.com" required></div>
+                    <div class="form-group">
+                        <label for="perfil">Perfil de acesso (role)</label>
+                        <select id="perfil" name="perfil" required>
+                            <option value="" selected disabled>Selecione a permissão...</option>
+                            <option value="medico">Médico (Doutor)</option>
+                            <option value="recepcao">Recepção (Secretária)</option>
+                            <option value="admin">Administrador (Acesso Total)</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="grupoCrm" style="display:none">
+                        <label for="crm">CRM / Registro profissional</label>
+                        <input id="crm" name="crm" placeholder="Ex: CRM/PE 123456">
+                    </div>
+                    <div class="form-group"><label for="senha">Senha provisória</label><input id="senha" name="senha" type="password" autocomplete="new-password" minlength="8" placeholder="Mínimo 8 caracteres" required></div>
+                    <button type="submit" class="btn-submit">Cadastrar Colaborador</button>
+                </form>
+            </section>
+            <section class="card-box">
+                <h2>Colaboradores Cadastrados</h2>
+                <div class="table-responsive" role="region" aria-label="Colaboradores demonstrativos; deslize horizontalmente para ver todas as colunas" tabindex="0">
+                    <table class="data-table">
+                        <caption class="sr-only">Colaboradores fictícios para demonstração</caption>
+                        <thead><tr><th scope="col">Nome</th><th scope="col">Perfil</th><th scope="col">Status</th><th scope="col">Ação</th></tr></thead>
+                        <tbody><tr><td><strong>Profissional Demonstração</strong><br><small style="color:#526277">profissional@example.com</small></td><td><span class="badge badge-medico">Médico</span></td><td><span class="status-tag status-ativo">Ativo</span></td><td><button class="btn-action btn-desativar" type="button">Desativar Acesso</button></td></tr></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+</div>
+<script src="public/js/preview.js"></script>
+<script>
+document.getElementById('perfil').addEventListener('change', function () {
+    const grupoCrm = document.getElementById('grupoCrm');
+    const inputCrm = document.getElementById('crm');
+    const medico = this.value === 'medico';
+    grupoCrm.style.display = medico ? 'block' : 'none';
+    inputCrm.required = medico;
+    if (!medico) inputCrm.value = '';
+});
+</script>
+</body>
+</html>

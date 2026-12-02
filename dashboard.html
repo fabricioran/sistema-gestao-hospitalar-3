@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - MedConnect</title>
+    <link rel="stylesheet" href="public/css/app.css">
+    <link rel="stylesheet" href="public/css/dashboard.css">
+    <link rel="stylesheet" href="public/css/preview.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+<div class="app-layout">
+    <aside class="sidebar" aria-label="Navegação principal">
+        <div>
+            <a class="sidebar-brand" href="index.html"><span class="logo-icon" aria-hidden="true">M</span><span>MedConnect</span></a>
+            <nav class="sidebar-nav" aria-label="Menu principal">
+                <ul class="sidebar-menu">
+                    <li><a href="dashboard.html" class="active" aria-current="page"><span aria-hidden="true">📊</span> Dashboard</a></li>
+                    <li><a href="prontuarios.html"><span aria-hidden="true">📋</span> Prontuários</a></li>
+                    <li><a href="agendamentos.html"><span aria-hidden="true">📅</span> Agendamentos</a></li>
+                    <li><a href="funcionarios.html"><span aria-hidden="true">👥</span> Colaboradores</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="sidebar-footer"><a class="btn-logout" href="index.html"><span aria-hidden="true">↳</span> Voltar ao portal</a></div>
+    </aside>
+    <main id="conteudo" class="main-content" tabindex="-1">
+        <header class="topbar">
+            <div class="topbar-title"><h1>Painel Principal</h1><p>Bem-vindo ao MedConnect</p></div>
+            <div class="topbar-actions"><div class="user-avatar" aria-hidden="true">DM</div></div>
+        </header>
+        <p class="preview-note" role="note">Pré-visualização estática: dados demonstrativos; formulários não salvam informações.</p>
+        <section class="stats-grid" aria-label="Indicadores">
+            <article class="stat-card"><div class="stat-icon blue" aria-hidden="true">📅</div><div class="stat-info"><span class="stat-title">Consultas Hoje</span><strong class="stat-value">8</strong></div></article>
+            <article class="stat-card"><div class="stat-icon green" aria-hidden="true">👥</div><div class="stat-info"><span class="stat-title">Pacientes Cadastrados</span><strong class="stat-value">1.248</strong></div></article>
+            <article class="stat-card"><div class="stat-icon orange" aria-hidden="true">📋</div><div class="stat-info"><span class="stat-title">Prontuários Atualizados</span><strong class="stat-value">36</strong></div></article>
+            <article class="stat-card"><div class="stat-icon purple" aria-hidden="true">⏳</div><div class="stat-info"><span class="stat-title">Aguardando Atendimento</span><strong class="stat-value">3</strong></div></article>
+        </section>
+        <section class="section-card">
+            <h2>Ações Rápidas</h2>
+            <div class="actions-grid">
+                <a class="action-card" href="prontuarios.html"><div class="action-icon" aria-hidden="true">📋</div><div class="action-title">Novo Prontuário</div><div class="action-desc">Registrar atendimento clínico</div></a>
+                <a class="action-card" href="agendamentos.html"><div class="action-icon" aria-hidden="true">📅</div><div class="action-title">Agendar Consulta</div><div class="action-desc">Marcar horário para paciente</div></a>
+                <a class="action-card" href="agendamentos.html#cadastrar"><div class="action-icon" aria-hidden="true">👤</div><div class="action-title">Cadastrar Paciente</div><div class="action-desc">Adicionar novo cadastro de paciente</div></a>
+            </div>
+        </section>
+        <section class="section-card">
+            <div class="section-header"><h2>Consultas Agendadas para Hoje</h2><a href="agendamentos.html" class="link-see-all">Ver todas →</a></div>
+            <div class="table-responsive" role="region" aria-label="Consultas agendadas para hoje" tabindex="0">
+                <table class="data-table">
+                    <caption class="sr-only">Consultas demonstrativas agendadas para hoje</caption>
+                    <thead><tr><th scope="col">Horário</th><th scope="col">Paciente</th><th scope="col">Médico / Especialidade</th><th scope="col">Status</th><th scope="col">Ações</th></tr></thead>
+                    <tbody>
+                        <tr><td>09:00</td><td>Paciente Demonstração 01</td><td>Clínica Geral</td><td><span class="badge status-waiting">Aguardando</span></td><td><a class="btn-table-action" href="prontuarios.html">Atender</a></td></tr>
+                        <tr><td>10:30</td><td>Paciente Demonstração 02</td><td>Cardiologia</td><td><span class="badge status-waiting">Confirmado</span></td><td><a class="btn-table-action" href="prontuarios.html">Atender</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="public/js/app.js"></script>
+</body>
+</html>
