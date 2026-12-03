@@ -60,7 +60,7 @@ Os documentos de planejamento e avaliação abaixo acompanham o projeto MedConne
 |---|---|
 | [Backlog e quadro de tarefas](docs/backlog-quadro-tarefas.md) | [PDF](docs/backlog-quadro-tarefas.pdf) |
 | [Avaliação heurística](docs/relatorio-avaliacao-heuristica.md) | [PDF](docs/relatorio-avaliacao-heuristica.pdf) |
-| [Acessibilidade — resumo ampliado](docs/acessibilidade-resumo.md) | [PDF](docs/acessibilidade-resumo.pdf) |
+| [Acessibilidade](docs/acessibilidade-resumo.md) | [PDF](docs/acessibilidade-resumo.pdf) |
 | [Guia de acessibilidade](docs/acessibilidade.md) | Markdown |
 | [Protótipo e telas planejadas](docs/figma-prototipo.md) | Markdown |
 

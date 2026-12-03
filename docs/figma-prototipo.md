@@ -22,6 +22,4 @@ Todas as telas usam sidebar fixa em desktop, menu adaptável no topo em telas me
 
 ## Link do protótipo
 
-Preencher após publicar o projeto no Figma:
-
-`https://www.figma.com/community/file/SEU-LINK-AQUI`
+[Acessar o protótipo no Figma](https://www.figma.com/make/7ntEeyV1KGcxCW6FgKIXMX/Design-Staff-Login-Page--c%C3%B3pia-?fullscreen=1&t=Rx5RjWSkRVVNuQsM-1&code-node-id=0-9)
