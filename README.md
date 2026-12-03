@@ -52,6 +52,18 @@ Para executar em um servidor local, use a extensão **Live Server** do VS Code o
 
 Como o arquivo `index.html` está na raiz do repositório, o projeto pode ser publicado pelo GitHub Pages usando a branch `main` e a pasta `/(root)` em **Settings → Pages**.
 
+## Documentação
+
+Os documentos de planejamento e avaliação abaixo acompanham o projeto MedConnect. Alguns descrevem a versão Laravel mais ampla; este repositório, por sua vez, publica somente o protótipo estático em HTML, CSS e JavaScript.
+
+| Documento | Formato |
+|---|---|
+| [Backlog e quadro de tarefas](docs/backlog-quadro-tarefas.md) | [PDF](docs/backlog-quadro-tarefas.pdf) |
+| [Avaliação heurística](docs/relatorio-avaliacao-heuristica.md) | [PDF](docs/relatorio-avaliacao-heuristica.pdf) |
+| [Acessibilidade — resumo ampliado](docs/acessibilidade-resumo.md) | [PDF](docs/acessibilidade-resumo.pdf) |
+| [Guia de acessibilidade](docs/acessibilidade.md) | Markdown |
+| [Protótipo e telas planejadas](docs/figma-prototipo.md) | Markdown |
+
 ## Estrutura
 
 ```text
@@ -64,10 +76,11 @@ Como o arquivo `index.html` está na raiz do repositório, o projeto pode ser pu
 ├── funcionarios.html
 ├── acesso-negado.html
 ├── agendamento-indisponivel.html
-└── public/
-    ├── css/       # Folhas de estilo
-    ├── images/    # Imagens utilizadas pela interface
-    └── js/        # Scripts e comportamentos demonstrativos
+├── public/
+│   ├── css/       # Folhas de estilo
+│   ├── images/    # Imagens utilizadas pela interface
+│   └── js/        # Scripts e comportamentos demonstrativos
+└── docs/          # Documentos do projeto
 ```
 
 As páginas ficam na raiz para que `index.html` funcione como entrada padrão do GitHub Pages; estilos, scripts e imagens ficam agrupados em `public/`.
